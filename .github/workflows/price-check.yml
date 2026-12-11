@@ -1,11 +1,13 @@
 name: Benetton Price Monitor
 
 on:
+  push:
+    branches: [main]
   schedule:
     # Morning run (~09:17 Berlin time / 08:17 UTC) + natural GitHub jitter (3-20 min)
     - cron: "17 8 * * *"
     # Evening run (~19:43 Berlin time / 18:43 UTC) + natural GitHub jitter (3-20 min)
-    - cron: "43 18 * * *"
+    - cron: "43 19 * * *"
   # Allow manual trigger at any time
   workflow_dispatch:
 
