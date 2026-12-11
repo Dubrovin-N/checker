@@ -9,12 +9,10 @@ export default defineConfig({
   reporter: "html",
 
   use: {
-    // Эмуляция пользователя из Германии
     locale: "de-DE",
     timezoneId: "Europe/Berlin",
     viewport: { width: 1280, height: 800 },
 
-    // Сохранять скриншот и трейс только если тест упал
     screenshot: "only-on-failure",
     trace: "on-first-retry",
   },
@@ -24,7 +22,7 @@ export default defineConfig({
       name: "chromium",
       use: {
         ...devices["Desktop Chrome"],
-        // Переопределяем viewport из пресета Desktop Chrome на 1280x800
+
         viewport: { width: 1280, height: 800 },
       },
     },
